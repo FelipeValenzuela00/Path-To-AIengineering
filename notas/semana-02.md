@@ -12,4 +12,4 @@ Me sigue costando la vuelta al código escrito y a la sintaxis de Python. Poco a
 
 ## Qué sigue
 
-El próximo paso es empezar a aprender a usar las API de Claude en proyectos. Fue adelantada ya que lo necesito para otro proyecto y creo conveniente matar 2 pájaros de 1 tiro.
+El próximo paso es empezar a aprender a usar las API de Claude en proyectos. Fue adelantada ya que lo necesito para otro proyecto y creo conveniente matar dos pájaros de un tiro.

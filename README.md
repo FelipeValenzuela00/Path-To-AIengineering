@@ -1,5 +1,5 @@
 # Path-To-AIengineering
-En este repositorio expondré (de manera vergonzosa) mi camino para convertirme en un desarrollador enfocado en inteligencia artificial. Ya realicé algunos proyectos con apis de AI, en otros lenguajes, pero la meta es volverme capaz de crear sistemas confiables con inteligencia artificial y python
+En este repositorio expondré (de manera vergonzosa) mi camino para convertirme en un desarrollador enfocado en inteligencia artificial. Ya realicé algunos proyectos con APIs de IA en otros lenguajes, pero la meta es volverme capaz de crear sistemas confiables con inteligencia artificial y Python.
 
 ## El programa
 
