@@ -12,6 +12,12 @@
 - [x] **Proyecto 1:** el CLI `organizador` (hecho: `--por-fecha`; `--deshacer` queda opcional, guía en `notas/deshacer-diseno.md`). Ya existe una versión base: léela hasta entender cada línea y agrégale tú una función nueva con su test (por ejemplo `--por-fecha` o `--deshacer`). Si no lo escribiste tú, no lo puedes defender en una entrevista.
 - Terminado cuando: tests en verde, `ruff` limpio, CI pasando en GitHub, README publicado.
 
+## Proyecto extra: RAG + MCP con evaluación (adelantado, nov-2026)
+Adelantado porque es la brecha principal en las ofertas a las que Felipe postula (por ejemplo, "nociones de agentes, MCP y RAG" como requisito excluyente).
+- [ ] **Proyecto:** servidor MCP en Python con búsqueda semántica sobre documentos propios y un reporte de métricas de recuperación (`proyecto-rag-mcp/`). Embeddings locales, sin costo.
+- Terminado cuando: tests en verde, CI, reporte de métricas generado con un comando y README publicado.
+- La semana 3 (API de Claude) queda en pausa hasta terminarlo; se retoma cuando haya crédito en la API.
+
 ## Fase 2: LLMs aplicados (semanas 3-4)
 Adelantada (11-nov) porque se aplica directo al asistente financiero, que migra de NIM a Claude.
 - [ ] Semana 3: API de Claude (mensajes, system prompts, streaming, salida estructurada con `pydantic`).

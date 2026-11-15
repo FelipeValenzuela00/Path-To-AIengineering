@@ -15,6 +15,7 @@ Programa de 12 semanas (~20 h/semana) para pasar de "uso APIs de IA" a "construy
 | Fase | Proyecto | Estado |
 |---|---|---|
 | 1. Python profesional | [`organizador`](fase1-python/organizador/): CLI con tests y CI | hecho |
+| Extra. RAG + MCP | Servidor MCP con búsqueda y métricas | en curso |
 | 2. LLMs aplicados | Asistente con tool use | pendiente |
 | 3. APIs | API FastAPI con Docker | pendiente |
 | 4. RAG y evaluación | RAG con reporte de métricas | pendiente |

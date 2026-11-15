@@ -1,0 +1,22 @@
+[
+  {"pregunta": "¿Qué porcentaje del sueldo debería destinar a necesidades y cuánto a gustos?", "documento": "presupuesto.md"},
+  {"pregunta": "¿Cómo armo un plan mensual para no quedarme sin plata antes de fin de mes?", "documento": "presupuesto.md"},
+  {"pregunta": "¿Cuántos meses de gastos debería tener guardados por si pierdo el trabajo?", "documento": "fondo-emergencia.md"},
+  {"pregunta": "¿Dónde conviene guardar la plata para imprevistos?", "documento": "fondo-emergencia.md"},
+  {"pregunta": "Tengo varios préstamos, ¿cuál pago primero?", "documento": "deudas.md"},
+  {"pregunta": "¿Qué diferencia hay entre el método avalancha y la bola de nieve?", "documento": "deudas.md"},
+  {"pregunta": "¿Qué pasa si pago solo el mínimo del resumen?", "documento": "tarjeta-credito.md"},
+  {"pregunta": "¿Conviene comprar en cuotas con la tarjeta?", "documento": "tarjeta-credito.md"},
+  {"pregunta": "¿Por qué dicen que hay que empezar a ahorrar joven?", "documento": "interes-compuesto.md"},
+  {"pregunta": "¿Cómo crecen los intereses que se suman al capital?", "documento": "interes-compuesto.md"},
+  {"pregunta": "Si los precios suben, ¿qué pasa con la plata que tengo guardada?", "documento": "inflacion.md"},
+  {"pregunta": "¿Qué es la tasa real de una inversión?", "documento": "inflacion.md"},
+  {"pregunta": "¿Qué tengo que tener resuelto antes de empezar a invertir?", "documento": "inversion-basica.md"},
+  {"pregunta": "¿Por qué es importante diversificar?", "documento": "inversion-basica.md"},
+  {"pregunta": "¿Cómo hago para ahorrar sin depender de la fuerza de voluntad?", "documento": "ahorro-automatico.md"},
+  {"pregunta": "¿Qué significa pagarse primero?", "documento": "ahorro-automatico.md"},
+  {"pregunta": "¿Cómo detecto en qué se me va la plata en cosas chiquitas?", "documento": "gastos-hormiga.md"},
+  {"pregunta": "¿Cuánto suma un café por día en un año?", "documento": "gastos-hormiga.md"},
+  {"pregunta": "Quiero juntar plata para un viaje, ¿cómo calculo cuánto separar por mes?", "documento": "metas-financieras.md"},
+  {"pregunta": "¿Cómo defino un objetivo de ahorro que se pueda cumplir?", "documento": "metas-financieras.md"}
+]
