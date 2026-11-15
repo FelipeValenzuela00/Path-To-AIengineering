@@ -19,7 +19,7 @@ Programa de 12 semanas (~20 h/semana) para pasar de "uso APIs de IA" a "construy
 | 3. APIs | API FastAPI con Docker | pendiente |
 | 4. RAG y evaluación | RAG con reporte de métricas | pendiente |
 | 5. Agentes y producción | Agente desplegado | pendiente |
-| En paralelo | CV, LinkedIn y postulaciones | pendiente |
+| En paralelo | CV, LinkedIn y postulaciones | hecho |
 
 ## Regla de oro
 Cada proyecto termina con: README, tests en verde, CI y repo público en GitHub. Si no está publicado, no cuenta.
