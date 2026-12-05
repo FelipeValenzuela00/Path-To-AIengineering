@@ -11,4 +11,13 @@ def partir(texto: str, tamano: int = 500, solapamiento: int = 100) -> list[str]:
     Lanza ValueError si `solapamiento >= tamano`.
     Pista: es tu `generar_trozos` de la semana 2, con un paso distinto del tamaño.
     """
-    raise NotImplementedError
+    resultado = []
+    if solapamiento >= tamano:
+        raise ValueError
+
+    for i in range(0, len(texto), tamano - solapamiento):
+        resultado.append(texto[i : i + tamano])
+        if i + tamano >= len(texto):
+            break
+
+    return resultado
